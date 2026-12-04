@@ -278,14 +278,6 @@
     ]
   },
   {
-    "source": "Sooniis-Frostmourne",
-    "target": "Akame-Gundrak",
-    "labels": [
-      "AOF#26618571",
-      "TOS#26084608"
-    ]
-  },
-  {
     "source": "Nzylina-Illidan",
     "target": "Laleta-Area 52",
     "labels": [
@@ -424,6 +416,7 @@
     "target": "Bunnï-Tichondrius",
     "labels": [
       "DON#24487752",
+      "KR#26881062",
       "MR#24291458",
       "RLP#26021196",
       "BV#24487745"
@@ -434,6 +427,7 @@
     "target": "Bunnï-Tichondrius",
     "labels": [
       "DON#24487752",
+      "KR#26881062",
       "MR#24291458",
       "RLP#26021196",
       "BV#24487745"
@@ -448,10 +442,32 @@
     ]
   },
   {
+    "source": "Sickosa-Illidan",
+    "target": "Bunnï-Tichondrius",
+    "labels": [
+      "KR#26881062"
+    ]
+  },
+  {
     "source": "Gatogato-Azralon",
     "target": "Bunnï-Tichondrius",
     "labels": [
+      "KR#26881062",
       "RLP#26021196"
+    ]
+  },
+  {
+    "source": "Akame-Gundrak",
+    "target": "Hellenico-Frostmourne",
+    "labels": [
+      "BV#26938031"
+    ]
+  },
+  {
+    "source": "Cikee-Frostmourne",
+    "target": "Hellenico-Frostmourne",
+    "labels": [
+      "BV#26938031"
     ]
   },
   {
@@ -511,6 +527,13 @@
     ]
   },
   {
+    "source": "Gadriel-Aerie Peak",
+    "target": "Cybeeqt-Frostmourne",
+    "labels": [
+      "BV#26904317"
+    ]
+  },
+  {
     "source": "Executionèr-Hyjal",
     "target": "Scarm-Moon Guard",
     "labels": [
@@ -546,6 +569,14 @@
   },
   {
     "source": "Cheeklord-Area 52",
+    "target": "Greenashen-Stormrage",
+    "labels": [
+      "AOF#26928206",
+      "BV#26928213"
+    ]
+  },
+  {
+    "source": "Cheeklord-Area 52",
     "target": "Cynx-Hyjal",
     "labels": [
       "DON#25215971"
@@ -559,17 +590,27 @@
     ]
   },
   {
-    "source": "Elmmerfud-Frostmourne",
+    "source": "Executionèr-Hyjal",
     "target": "Adlawd-Frostmourne",
     "labels": [
-      "RLP#26028315",
-      "TOS#26170611"
+      "KR#26855193",
+      "BV#26789348"
     ]
   },
   {
     "source": "Kevylx-Frostmourne",
     "target": "Adlawd-Frostmourne",
     "labels": [
+      "KR#26855193",
+      "TOS#26170611"
+    ]
+  },
+  {
+    "source": "Elmmerfud-Frostmourne",
+    "target": "Adlawd-Frostmourne",
+    "labels": [
+      "KR#26855193",
+      "RLP#26028315",
       "TOS#26170611"
     ]
   },
@@ -578,13 +619,6 @@
     "target": "Adlawd-Frostmourne",
     "labels": [
       "TOS#26170611"
-    ]
-  },
-  {
-    "source": "Executionèr-Hyjal",
-    "target": "Adlawd-Frostmourne",
-    "labels": [
-      "BV#26789348"
     ]
   },
   {
@@ -601,7 +635,8 @@
     "source": "Nzylina-Illidan",
     "target": "Wíz-Mal'Ganis",
     "labels": [
-      "DON#26798879"
+      "DON#26798879",
+      "KR#26927275"
     ]
   },
   {
@@ -786,10 +821,31 @@
     ]
   },
   {
+    "source": "Nzylina-Illidan",
+    "target": "Insertysz-Illidan",
+    "labels": [
+      "KR#26927275"
+    ]
+  },
+  {
     "source": "Sooniis-Frostmourne",
     "target": "Neilwar-Illidan",
     "labels": [
       "AOF#26618571"
+    ]
+  },
+  {
+    "source": "Akame-Gundrak",
+    "target": "Neilwar-Illidan",
+    "labels": [
+      "BV#26938031"
+    ]
+  },
+  {
+    "source": "Cikee-Frostmourne",
+    "target": "Neilwar-Illidan",
+    "labels": [
+      "BV#26938031"
     ]
   },
   {
@@ -874,21 +930,44 @@
     ]
   },
   {
-    "source": "Elwhy-Frostmourne",
+    "source": "Nzylina-Illidan",
+    "target": "Forrestgrips-Zul'jin",
+    "labels": [
+      "RLP#26924123"
+    ]
+  },
+  {
+    "source": "Xehmpest-Area 52",
+    "target": "Forrestgrips-Zul'jin",
+    "labels": [
+      "RLP#26924123"
+    ]
+  },
+  {
+    "source": "Executionèr-Hyjal",
     "target": "Redemptionlx-Frostmourne",
     "labels": [
-      "MR#25911370"
+      "KR#26855193"
     ]
   },
   {
     "source": "Kevylx-Frostmourne",
     "target": "Redemptionlx-Frostmourne",
     "labels": [
+      "KR#26855193",
       "MR#25911370"
     ]
   },
   {
     "source": "Elmmerfud-Frostmourne",
+    "target": "Redemptionlx-Frostmourne",
+    "labels": [
+      "KR#26855193",
+      "MR#25911370"
+    ]
+  },
+  {
+    "source": "Elwhy-Frostmourne",
     "target": "Redemptionlx-Frostmourne",
     "labels": [
       "MR#25911370"
@@ -898,14 +977,16 @@
     "source": "Nzylina-Illidan",
     "target": "Lassitude-Area 52",
     "labels": [
-      "KR#26536242"
+      "KR#26536242",
+      "RLP#26924123"
     ]
   },
   {
     "source": "Xehmpest-Area 52",
     "target": "Lassitude-Area 52",
     "labels": [
-      "KR#26536242"
+      "KR#26536242",
+      "RLP#26924123"
     ]
   },
   {
@@ -1073,6 +1154,13 @@
     ]
   },
   {
+    "source": "Gadriel-Aerie Peak",
+    "target": "Kaelìa-Frostmourne",
+    "labels": [
+      "BV#26904317"
+    ]
+  },
+  {
     "source": "Exxiw-Moon Guard",
     "target": "Thickies-Thrall",
     "labels": [
@@ -1126,6 +1214,13 @@
       "KR#25636139",
       "BV#25824982",
       "VSA#25824985"
+    ]
+  },
+  {
+    "source": "Gadriel-Aerie Peak",
+    "target": "Zephranê-Frostmourne",
+    "labels": [
+      "BV#26904317"
     ]
   },
   {
@@ -1213,14 +1308,6 @@
     ]
   },
   {
-    "source": "Sooniis-Frostmourne",
-    "target": "Cikee-Frostmourne",
-    "labels": [
-      "AOF#26618571",
-      "TOS#26084608"
-    ]
-  },
-  {
     "source": "Lagbugdc-Frostmourne",
     "target": "Valexr-Frostmourne",
     "labels": [
@@ -1264,12 +1351,20 @@
     ]
   },
   {
+    "source": "Gadriel-Aerie Peak",
+    "target": "Rjæ-Frostmourne",
+    "labels": [
+      "BV#26904317"
+    ]
+  },
+  {
     "source": "Cheeklord-Area 52",
     "target": "Shadowmastr-Sargeras",
     "labels": [
       "AOF#26590051",
       "DON#26469672",
-      "MR#25395932"
+      "MR#25395932",
+      "BV#26928213"
     ]
   },
   {
@@ -1284,6 +1379,14 @@
     "target": "Grooveygoog-Jubei'Thos",
     "labels": [
       "DON#26478783"
+    ]
+  },
+  {
+    "source": "Cheeklord-Area 52",
+    "target": "Noobadin-Sargeras",
+    "labels": [
+      "AOF#26928206",
+      "BV#26928213"
     ]
   },
   {
@@ -1316,6 +1419,14 @@
   },
   {
     "source": "Cheeklord-Area 52",
+    "target": "Groundfury-Sargeras",
+    "labels": [
+      "AOF#26928206",
+      "BV#26928213"
+    ]
+  },
+  {
+    "source": "Cheeklord-Area 52",
     "target": "Uzami-Hyjal",
     "labels": [
       "AOF#26590051",
@@ -1329,6 +1440,7 @@
     "target": "Wolfsgrr-Area 52",
     "labels": [
       "DON#26798879",
+      "KR#26927275",
       "RLP#26418131"
     ]
   },
