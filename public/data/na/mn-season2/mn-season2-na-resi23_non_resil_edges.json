@@ -281,6 +281,13 @@
     ]
   },
   {
+    "source": "Xehmpest-Area 52",
+    "target": "Blütritter-Mal'Ganis",
+    "labels": [
+      "VSA#27219392"
+    ]
+  },
+  {
     "source": "Rangedbad-Area 52",
     "target": "Prophethood-Stormrage",
     "labels": [
@@ -404,6 +411,38 @@
     ]
   },
   {
+    "source": "Elunelol-Elune",
+    "target": "Blitzzýs-Proudmoore",
+    "labels": [
+      "AOF#27222475",
+      "TOS#27222521"
+    ]
+  },
+  {
+    "source": "Cartidk-Area 52",
+    "target": "Blitzzýs-Proudmoore",
+    "labels": [
+      "AOF#27222475",
+      "TOS#27222521"
+    ]
+  },
+  {
+    "source": "Sickosa-Illidan",
+    "target": "Blitzzýs-Proudmoore",
+    "labels": [
+      "AOF#27222475",
+      "TOS#27222521"
+    ]
+  },
+  {
+    "source": "Gatogato-Azralon",
+    "target": "Blitzzýs-Proudmoore",
+    "labels": [
+      "AOF#27222475",
+      "TOS#27222521"
+    ]
+  },
+  {
     "source": "Coffeecita-Illidan",
     "target": "Blitzzýs-Proudmoore",
     "labels": [
@@ -487,7 +526,9 @@
     "target": "Líùdk-Area 52",
     "labels": [
       "DON#26847056",
-      "RLP#26418131"
+      "KR#27225451",
+      "RLP#26418131",
+      "TOS#27224443"
     ]
   },
   {
@@ -598,7 +639,17 @@
     "source": "Akame-Gundrak",
     "target": "Hellenico-Frostmourne",
     "labels": [
+      "MR#27250824",
+      "TOS#27250821",
       "BV#26938031"
+    ]
+  },
+  {
+    "source": "Bloodscholar-Frostmourne",
+    "target": "Hellenico-Frostmourne",
+    "labels": [
+      "MR#27250824",
+      "TOS#27250821"
     ]
   },
   {
@@ -664,6 +715,14 @@
     ]
   },
   {
+    "source": "Xehmpest-Area 52",
+    "target": "Scarm-Moon Guard",
+    "labels": [
+      "TOS#27219401",
+      "VSA#27219392"
+    ]
+  },
+  {
     "source": "Executionèr-Hyjal",
     "target": "Scarm-Moon Guard",
     "labels": [
@@ -717,6 +776,7 @@
     "target": "Hodge-Frostmourne",
     "labels": [
       "DON#27105262",
+      "RLP#27233190",
       "BV#27130458"
     ]
   },
@@ -913,6 +973,13 @@
     ]
   },
   {
+    "source": "Xehmpest-Area 52",
+    "target": "Gingrbear-Area 52",
+    "labels": [
+      "VSA#27219392"
+    ]
+  },
+  {
     "source": "Vaesarir-Bleeding Hollow",
     "target": "Plkawar-Emerald Dream",
     "labels": [
@@ -974,7 +1041,17 @@
     "source": "Akame-Gundrak",
     "target": "Neilwar-Illidan",
     "labels": [
+      "MR#27250824",
+      "TOS#27250821",
       "BV#26938031"
+    ]
+  },
+  {
+    "source": "Bloodscholar-Frostmourne",
+    "target": "Neilwar-Illidan",
+    "labels": [
+      "MR#27250824",
+      "TOS#27250821"
     ]
   },
   {
@@ -1010,15 +1087,6 @@
     "target": "Shenbiren-Illidan",
     "labels": [
       "MR#26141121"
-    ]
-  },
-  {
-    "source": "Xehmpest-Area 52",
-    "target": "Silzunë-Stormrage",
-    "labels": [
-      "AOF#26077402",
-      "KR#26130741",
-      "VSA#26130738"
     ]
   },
   {
@@ -1150,6 +1218,27 @@
     ]
   },
   {
+    "source": "Akame-Gundrak",
+    "target": "Euphony-Barthilas",
+    "labels": [
+      "KR#27250820"
+    ]
+  },
+  {
+    "source": "Bloodscholar-Frostmourne",
+    "target": "Euphony-Barthilas",
+    "labels": [
+      "KR#27250820"
+    ]
+  },
+  {
+    "source": "Neilsham-Illidan",
+    "target": "Euphony-Barthilas",
+    "labels": [
+      "KR#27250820"
+    ]
+  },
+  {
     "source": "Milkychao-Illidan",
     "target": "Lassitude-Area 52",
     "labels": [
@@ -1163,6 +1252,7 @@
       "AOF#27075458",
       "KR#26536242",
       "RLP#26924123",
+      "TOS#27224443",
       "VSA#27021810"
     ]
   },
@@ -1277,6 +1367,14 @@
     "target": "Milkcha-Illidan",
     "labels": [
       "RLP#25658414"
+    ]
+  },
+  {
+    "source": "Xehmpest-Area 52",
+    "target": "Skredywar-Area 52",
+    "labels": [
+      "TOS#27219401",
+      "VSA#27219392"
     ]
   },
   {
@@ -1524,6 +1622,7 @@
     "target": "Silkyrope-Frostmourne",
     "labels": [
       "DON#27105262",
+      "RLP#27233190",
       "BV#27130458"
     ]
   },
@@ -1715,21 +1814,34 @@
     "source": "Coffeecita-Illidan",
     "target": "Irene-Frostmourne",
     "labels": [
-      "KR#27075557"
+      "DON#27248448",
+      "KR#27075557",
+      "MR#27248490"
     ]
   },
   {
     "source": "Alendk-Illidan",
     "target": "Irene-Frostmourne",
     "labels": [
-      "KR#27075557"
+      "DON#27248448",
+      "KR#27075557",
+      "MR#27248490"
     ]
   },
   {
     "source": "Vitch-Ragnaros",
     "target": "Irene-Frostmourne",
     "labels": [
-      "KR#27075557"
+      "DON#27248448",
+      "KR#27075557",
+      "MR#27248490"
+    ]
+  },
+  {
+    "source": "Silzunë-Stormrage",
+    "target": "Irene-Frostmourne",
+    "labels": [
+      "MR#27248490"
     ]
   },
   {
@@ -1811,6 +1923,13 @@
     ]
   },
   {
+    "source": "Adlawd-Frostmourne",
+    "target": "Isosneaky-Frostmourne",
+    "labels": [
+      "RLP#27233190"
+    ]
+  },
+  {
     "source": "Gadriel-Aerie Peak",
     "target": "Rjæ-Frostmourne",
     "labels": [
@@ -1844,14 +1963,29 @@
     "target": "Magicroue-Frostmourne",
     "labels": [
       "AOF#27185587",
-      "RLP#27185588"
+      "KR#27250820",
+      "MR#27250824",
+      "RLP#27185588",
+      "TOS#27250821",
+      "BV#27250815"
     ]
   },
   {
     "source": "Bloodscholar-Frostmourne",
     "target": "Magicroue-Frostmourne",
     "labels": [
-      "RLP#27185588"
+      "KR#27250820",
+      "MR#27250824",
+      "RLP#27185588",
+      "TOS#27250821",
+      "BV#27250815"
+    ]
+  },
+  {
+    "source": "Neilsham-Illidan",
+    "target": "Magicroue-Frostmourne",
+    "labels": [
+      "KR#27250820"
     ]
   },
   {
@@ -1889,10 +2023,19 @@
     ]
   },
   {
+    "source": "Adlawd-Frostmourne",
+    "target": "Grooveygoog-Jubei'Thos",
+    "labels": [
+      "RLP#27233190",
+      "BV#27262840"
+    ]
+  },
+  {
     "source": "Cheeklord-Area 52",
     "target": "Noobadin-Sargeras",
     "labels": [
       "AOF#26928206",
+      "MR#27220622",
       "RLP#26968343",
       "TOS#26968340",
       "BV#26928213"
@@ -1931,6 +2074,7 @@
     "target": "Groundfury-Sargeras",
     "labels": [
       "AOF#26928206",
+      "MR#27220622",
       "RLP#26968343",
       "TOS#26968340",
       "BV#26928213"
