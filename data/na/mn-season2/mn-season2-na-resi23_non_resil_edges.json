@@ -298,13 +298,6 @@
     ]
   },
   {
-    "source": "Xehmpest-Area 52",
-    "target": "Blütritter-Mal'Ganis",
-    "labels": [
-      "VSA#27219392"
-    ]
-  },
-  {
     "source": "Rangedbad-Area 52",
     "target": "Prophethood-Stormrage",
     "labels": [
@@ -754,21 +747,6 @@
     ]
   },
   {
-    "source": "Xehmpest-Area 52",
-    "target": "Scarm-Moon Guard",
-    "labels": [
-      "TOS#27219401",
-      "VSA#27219392"
-    ]
-  },
-  {
-    "source": "Executionèr-Hyjal",
-    "target": "Scarm-Moon Guard",
-    "labels": [
-      "BV#26789348"
-    ]
-  },
-  {
     "source": "Yamatekudasi-Frostmourne",
     "target": "Kiiwî-Frostmourne",
     "labels": [
@@ -832,10 +810,25 @@
     ]
   },
   {
+    "source": "Cyn-Hyjal",
+    "target": "Sense-Tichondrius",
+    "labels": [
+      "TOS#27356879"
+    ]
+  },
+  {
+    "source": "Cyn-Hyjal",
+    "target": "Brceus-Tichondrius",
+    "labels": [
+      "TOS#27356879"
+    ]
+  },
+  {
     "source": "Adlawd-Frostmourne",
     "target": "Hodge-Frostmourne",
     "labels": [
       "DON#27105262",
+      "KR#27321507",
       "RLP#27233190",
       "BV#27130458"
     ]
@@ -1023,20 +1016,6 @@
     "target": "Saracens-Area 52",
     "labels": [
       "MR#24783443"
-    ]
-  },
-  {
-    "source": "Elmmerfud-Frostmourne",
-    "target": "Gingrbear-Area 52",
-    "labels": [
-      "RLP#26028315"
-    ]
-  },
-  {
-    "source": "Xehmpest-Area 52",
-    "target": "Gingrbear-Area 52",
-    "labels": [
-      "VSA#27219392"
     ]
   },
   {
@@ -1402,14 +1381,6 @@
     ]
   },
   {
-    "source": "Xehmpest-Area 52",
-    "target": "Skredywar-Area 52",
-    "labels": [
-      "TOS#27219401",
-      "VSA#27219392"
-    ]
-  },
-  {
     "source": "Vaesarir-Bleeding Hollow",
     "target": "Stinkylinky-Sargeras",
     "labels": [
@@ -1622,6 +1593,7 @@
     "target": "Silkyrope-Frostmourne",
     "labels": [
       "DON#27105262",
+      "KR#27321507",
       "RLP#27233190",
       "BV#27130458"
     ]
@@ -1709,7 +1681,8 @@
     "source": "Thottypal-Proudmoore",
     "target": "Xipto-Sargeras",
     "labels": [
-      "DON#26777948"
+      "DON#26777948",
+      "BV#27348757"
     ]
   },
   {
@@ -1969,6 +1942,7 @@
     "labels": [
       "AOF#26590051",
       "DON#26469672",
+      "KR#27361685",
       "MR#25395932",
       "RLP#26968343",
       "TOS#26968340",
@@ -2037,6 +2011,7 @@
     "source": "Adlawd-Frostmourne",
     "target": "Grooveygoog-Jubei'Thos",
     "labels": [
+      "KR#27321507",
       "RLP#27233190",
       "BV#27262840"
     ]
@@ -2046,6 +2021,7 @@
     "target": "Noobadin-Sargeras",
     "labels": [
       "AOF#26928206",
+      "KR#27361685",
       "MR#27220622",
       "RLP#26968343",
       "TOS#26968340",
@@ -2085,6 +2061,7 @@
     "target": "Groundfury-Sargeras",
     "labels": [
       "AOF#26928206",
+      "KR#27361685",
       "MR#27220622",
       "RLP#26968343",
       "TOS#26968340",
@@ -2137,6 +2114,13 @@
     "target": "Lilicha-Illidan",
     "labels": [
       "MR#27266901"
+    ]
+  },
+  {
+    "source": "Cyn-Hyjal",
+    "target": "Thornhub-Moonrunner",
+    "labels": [
+      "TOS#27356879"
     ]
   },
   {
@@ -2200,11 +2184,19 @@
     ]
   },
   {
+    "source": "Cyn-Hyjal",
+    "target": "Nairda-Tichondrius",
+    "labels": [
+      "TOS#27356879"
+    ]
+  },
+  {
     "source": "Cheeklord-Area 52",
     "target": "Seraphinexd-Illidan",
     "labels": [
       "AOF#26590051",
       "DON#26358646",
+      "KR#27361685",
       "MR#26141121",
       "RLP#26968343",
       "TOS#26137343",
