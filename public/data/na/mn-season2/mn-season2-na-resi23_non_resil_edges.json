@@ -96,6 +96,7 @@
     "target": "Junkratxd-Sargeras",
     "labels": [
       "MR#27177865",
+      "TOS#27472521",
       "BV#27177862"
     ]
   },
@@ -196,7 +197,8 @@
     "target": "Spritepizza-Stormrage",
     "labels": [
       "DON#27297651",
-      "BV#27128862"
+      "BV#27128862",
+      "VSA#27422620"
     ]
   },
   {
@@ -204,6 +206,13 @@
     "target": "Spritepizza-Stormrage",
     "labels": [
       "BV#27128862"
+    ]
+  },
+  {
+    "source": "Squishvegan-Area 52",
+    "target": "Spritepizza-Stormrage",
+    "labels": [
+      "VSA#27422620"
     ]
   },
   {
@@ -427,36 +436,6 @@
     ]
   },
   {
-    "source": "Elwhy-Frostmourne",
-    "target": "Spikè-Sargeras",
-    "labels": [
-      "KR#26088229"
-    ]
-  },
-  {
-    "source": "Elmmerfud-Frostmourne",
-    "target": "Spikè-Sargeras",
-    "labels": [
-      "KR#26088229"
-    ]
-  },
-  {
-    "source": "Nzylina-Illidan",
-    "target": "Spikè-Sargeras",
-    "labels": [
-      "RLP#27309156",
-      "TOS#26972818",
-      "VSA#27366072"
-    ]
-  },
-  {
-    "source": "Forrestmoose-Zul'jin",
-    "target": "Spikè-Sargeras",
-    "labels": [
-      "VSA#27366072"
-    ]
-  },
-  {
     "source": "Exxibae-Stormrage",
     "target": "Stinkguy-Illidan",
     "labels": [
@@ -612,9 +591,24 @@
     "labels": [
       "DON#26847056",
       "KR#27225451",
+      "MR#27461481",
       "RLP#26418131",
       "TOS#27224443",
       "VSA#27419178"
+    ]
+  },
+  {
+    "source": "Insertysz-Illidan",
+    "target": "Líùdk-Area 52",
+    "labels": [
+      "MR#27461481"
+    ]
+  },
+  {
+    "source": "Insertysz-Illidan",
+    "target": "Teldryn-The Scryers",
+    "labels": [
+      "AOF#27469330"
     ]
   },
   {
@@ -783,7 +777,8 @@
       "KR#26943738",
       "MR#27278395",
       "RLP#27138245",
-      "BV#26904317"
+      "BV#26904317",
+      "VSA#27434924"
     ]
   },
   {
@@ -853,6 +848,7 @@
     "source": "Cyn-Hyjal",
     "target": "Sense-Tichondrius",
     "labels": [
+      "MR#27462351",
       "TOS#27356879"
     ]
   },
@@ -860,6 +856,7 @@
     "source": "Cyn-Hyjal",
     "target": "Brceus-Tichondrius",
     "labels": [
+      "MR#27462351",
       "TOS#27356879"
     ]
   },
@@ -891,12 +888,21 @@
     ]
   },
   {
+    "source": "Insertysz-Illidan",
+    "target": "Wíz-Mal'Ganis",
+    "labels": [
+      "AOF#27469330",
+      "BV#27425430"
+    ]
+  },
+  {
     "source": "Nzylina-Illidan",
     "target": "Wíz-Mal'Ganis",
     "labels": [
       "DON#26798879",
       "KR#26927275",
       "TOS#26972818",
+      "BV#27425430",
       "VSA#27366072"
     ]
   },
@@ -987,6 +993,20 @@
     "target": "Kid-Moon Guard",
     "labels": [
       "MR#25489596"
+    ]
+  },
+  {
+    "source": "Squishvegan-Area 52",
+    "target": "Probabiliboo-Thrall",
+    "labels": [
+      "VSA#27422620"
+    ]
+  },
+  {
+    "source": "Wildzaps-Hyjal",
+    "target": "Probabiliboo-Thrall",
+    "labels": [
+      "VSA#27422620"
     ]
   },
   {
@@ -1219,7 +1239,8 @@
     "labels": [
       "AOF#27075458",
       "DON#27368582",
-      "RLP#26924123"
+      "RLP#26924123",
+      "BV#27464976"
     ]
   },
   {
@@ -1227,7 +1248,8 @@
     "target": "Forrestgrips-Zul'jin",
     "labels": [
       "AOF#27075458",
-      "RLP#26924123"
+      "RLP#26924123",
+      "BV#27464976"
     ]
   },
   {
@@ -1242,6 +1264,20 @@
     "target": "Forrestgrips-Zul'jin",
     "labels": [
       "MR#25828454"
+    ]
+  },
+  {
+    "source": "Blütritter-Mal'Ganis",
+    "target": "Forrestgrips-Zul'jin",
+    "labels": [
+      "BV#27464976"
+    ]
+  },
+  {
+    "source": "Lassitude-Area 52",
+    "target": "Forrestgrips-Zul'jin",
+    "labels": [
+      "BV#27464976"
     ]
   },
   {
@@ -1317,41 +1353,6 @@
     ]
   },
   {
-    "source": "Milkychao-Illidan",
-    "target": "Lassitude-Area 52",
-    "labels": [
-      "AOF#27075458"
-    ]
-  },
-  {
-    "source": "Nzylina-Illidan",
-    "target": "Lassitude-Area 52",
-    "labels": [
-      "AOF#27075458",
-      "KR#26536242",
-      "RLP#26924123",
-      "TOS#27224443",
-      "VSA#27021810"
-    ]
-  },
-  {
-    "source": "Xehmpest-Area 52",
-    "target": "Lassitude-Area 52",
-    "labels": [
-      "AOF#27075458",
-      "KR#26536242",
-      "RLP#26924123",
-      "VSA#27021810"
-    ]
-  },
-  {
-    "source": "Forrestmoose-Zul'jin",
-    "target": "Lassitude-Area 52",
-    "labels": [
-      "VSA#27021810"
-    ]
-  },
-  {
     "source": "Executionèr-Hyjal",
     "target": "Yametekudasy-Frostmourne",
     "labels": [
@@ -1414,6 +1415,20 @@
     "target": "Yametekudasy-Frostmourne",
     "labels": [
       "BV#26540496"
+    ]
+  },
+  {
+    "source": "Blütritter-Mal'Ganis",
+    "target": "Eleikodk-Mal'Ganis",
+    "labels": [
+      "DON#27457277"
+    ]
+  },
+  {
+    "source": "Skredywar-Area 52",
+    "target": "Eleikodk-Mal'Ganis",
+    "labels": [
+      "DON#27457277"
     ]
   },
   {
@@ -1514,6 +1529,7 @@
     "labels": [
       "DON#27026118",
       "MR#27177865",
+      "TOS#27472521",
       "BV#27177862"
     ]
   },
@@ -1542,7 +1558,8 @@
       "KR#26943738",
       "MR#27278395",
       "RLP#27138245",
-      "BV#26904317"
+      "BV#26904317",
+      "VSA#27434924"
     ]
   },
   {
@@ -1759,7 +1776,8 @@
     "labels": [
       "DON#27042197",
       "RLP#27138245",
-      "BV#26904317"
+      "BV#26904317",
+      "VSA#27434924"
     ]
   },
   {
@@ -1767,6 +1785,7 @@
     "target": "Xipto-Sargeras",
     "labels": [
       "DON#26777948",
+      "TOS#27472521",
       "BV#27348757"
     ]
   },
@@ -1782,6 +1801,20 @@
     "target": "Totemclass-Bleeding Hollow",
     "labels": [
       "DON#23295098"
+    ]
+  },
+  {
+    "source": "Squishvegan-Area 52",
+    "target": "Vikk-Area 52",
+    "labels": [
+      "VSA#27422620"
+    ]
+  },
+  {
+    "source": "Wildzaps-Hyjal",
+    "target": "Vikk-Area 52",
+    "labels": [
+      "VSA#27422620"
     ]
   },
   {
@@ -1883,7 +1916,8 @@
     "labels": [
       "DON#27248448",
       "KR#27075557",
-      "MR#27248490"
+      "MR#27248490",
+      "BV#27461782"
     ]
   },
   {
@@ -1892,7 +1926,8 @@
     "labels": [
       "DON#27248448",
       "KR#27075557",
-      "MR#27248490"
+      "MR#27248490",
+      "BV#27461782"
     ]
   },
   {
@@ -1901,7 +1936,8 @@
     "labels": [
       "DON#27248448",
       "KR#27075557",
-      "MR#27248490"
+      "MR#27248490",
+      "BV#27461782"
     ]
   },
   {
@@ -2018,20 +2054,8 @@
       "KR#26943738",
       "MR#27278395",
       "RLP#27138245",
-      "BV#26904317"
-    ]
-  },
-  {
-    "source": "Cheeklord-Area 52",
-    "target": "Shadowmastr-Sargeras",
-    "labels": [
-      "AOF#26590051",
-      "DON#26469672",
-      "KR#27361685",
-      "MR#25395932",
-      "RLP#26968343",
-      "TOS#26968340",
-      "BV#26928213"
+      "BV#26904317",
+      "VSA#27434924"
     ]
   },
   {
@@ -2102,18 +2126,6 @@
     ]
   },
   {
-    "source": "Cheeklord-Area 52",
-    "target": "Noobadin-Sargeras",
-    "labels": [
-      "AOF#26928206",
-      "KR#27361685",
-      "MR#27220622",
-      "RLP#26968343",
-      "TOS#26968340",
-      "BV#26928213"
-    ]
-  },
-  {
     "source": "Elmmerfud-Frostmourne",
     "target": "Marcado-Illidan",
     "labels": [
@@ -2143,18 +2155,6 @@
   },
   {
     "source": "Cheeklord-Area 52",
-    "target": "Groundfury-Sargeras",
-    "labels": [
-      "AOF#26928206",
-      "KR#27361685",
-      "MR#27220622",
-      "RLP#26968343",
-      "TOS#26968340",
-      "BV#26928213"
-    ]
-  },
-  {
-    "source": "Cheeklord-Area 52",
     "target": "Uzami-Hyjal",
     "labels": [
       "AOF#26590051",
@@ -2164,13 +2164,17 @@
     ]
   },
   {
-    "source": "Nzylina-Illidan",
-    "target": "Wolfsgrr-Area 52",
+    "source": "Blütritter-Mal'Ganis",
+    "target": "Demented-Mal'Ganis",
     "labels": [
-      "DON#26798879",
-      "KR#26927275",
-      "RLP#26418131",
-      "TOS#26972818"
+      "DON#27457277"
+    ]
+  },
+  {
+    "source": "Skredywar-Area 52",
+    "target": "Demented-Mal'Ganis",
+    "labels": [
+      "DON#27457277"
     ]
   },
   {
@@ -2241,6 +2245,7 @@
     "source": "Cyn-Hyjal",
     "target": "Thornhub-Moonrunner",
     "labels": [
+      "MR#27462351",
       "TOS#27356879"
     ]
   },
@@ -2250,6 +2255,7 @@
     "labels": [
       "DON#26777948",
       "MR#27177865",
+      "TOS#27426115",
       "BV#27177862"
     ]
   },
@@ -2257,7 +2263,8 @@
     "source": "Woxtoxic-Area 52",
     "target": "Shambolg-Tichondrius",
     "labels": [
-      "DON#26777948"
+      "DON#26777948",
+      "TOS#27426115"
     ]
   },
   {
@@ -2265,7 +2272,15 @@
     "target": "Shambolg-Tichondrius",
     "labels": [
       "MR#27177865",
+      "TOS#27426115",
       "BV#27177862"
+    ]
+  },
+  {
+    "source": "Forrestmoose-Zul'jin",
+    "target": "Shambolg-Tichondrius",
+    "labels": [
+      "TOS#27426115"
     ]
   },
   {
@@ -2305,23 +2320,25 @@
     ]
   },
   {
-    "source": "Cyn-Hyjal",
-    "target": "Nairda-Tichondrius",
+    "source": "Blütritter-Mal'Ganis",
+    "target": "Glasszap-Stormrage",
     "labels": [
-      "TOS#27356879"
+      "DON#27457277"
     ]
   },
   {
-    "source": "Cheeklord-Area 52",
-    "target": "Seraphinexd-Illidan",
+    "source": "Skredywar-Area 52",
+    "target": "Glasszap-Stormrage",
     "labels": [
-      "AOF#26590051",
-      "DON#26358646",
-      "KR#27361685",
-      "MR#26141121",
-      "RLP#26968343",
-      "TOS#26137343",
-      "BV#27026287"
+      "DON#27457277"
+    ]
+  },
+  {
+    "source": "Cyn-Hyjal",
+    "target": "Nairda-Tichondrius",
+    "labels": [
+      "MR#27462351",
+      "TOS#27356879"
     ]
   },
   {
