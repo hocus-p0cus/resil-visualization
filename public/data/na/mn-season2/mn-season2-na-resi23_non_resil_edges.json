@@ -181,8 +181,19 @@
     "source": "Khumi-Ragnaros",
     "target": "Spritepizza-Stormrage",
     "labels": [
+      "AOF#27594292",
       "DON#27297651",
       "BV#27128862"
+    ]
+  },
+  {
+    "source": "Wildzaps-Hyjal",
+    "target": "Spritepizza-Stormrage",
+    "labels": [
+      "AOF#27594292",
+      "DON#27297651",
+      "BV#27128862",
+      "VSA#27422620"
     ]
   },
   {
@@ -190,15 +201,6 @@
     "target": "Spritepizza-Stormrage",
     "labels": [
       "DON#27297651"
-    ]
-  },
-  {
-    "source": "Wildzaps-Hyjal",
-    "target": "Spritepizza-Stormrage",
-    "labels": [
-      "DON#27297651",
-      "BV#27128862",
-      "VSA#27422620"
     ]
   },
   {
@@ -241,6 +243,13 @@
     "target": "Rawrdh-Illidan",
     "labels": [
       "KR#26661017"
+    ]
+  },
+  {
+    "source": "Neilwar-Illidan",
+    "target": "Rawrdh-Illidan",
+    "labels": [
+      "RLP#27587010"
     ]
   },
   {
@@ -291,6 +300,13 @@
     "target": "Courroucé-Thrall",
     "labels": [
       "AOF#27507718"
+    ]
+  },
+  {
+    "source": "Wolfsgrr-Area 52",
+    "target": "Courroucé-Thrall",
+    "labels": [
+      "KR#27594252"
     ]
   },
   {
@@ -458,6 +474,13 @@
       "MR#26598778",
       "RLP#26597521",
       "TOS#26607971"
+    ]
+  },
+  {
+    "source": "Swordish-Aerie Peak",
+    "target": "Hannavi-Illidan",
+    "labels": [
+      "AOF#27596340"
     ]
   },
   {
@@ -643,37 +666,6 @@
     ]
   },
   {
-    "source": "Insertysz-Illidan",
-    "target": "Teldryn-The Scryers",
-    "labels": [
-      "AOF#27469330"
-    ]
-  },
-  {
-    "source": "Adeptkitten-Illidan",
-    "target": "Teldryn-The Scryers",
-    "labels": [
-      "DON#26976099",
-      "TOS#26977162"
-    ]
-  },
-  {
-    "source": "Thwash-Area 52",
-    "target": "Teldryn-The Scryers",
-    "labels": [
-      "DON#26976099",
-      "TOS#26977162"
-    ]
-  },
-  {
-    "source": "Ellìemental-Area 52",
-    "target": "Teldryn-The Scryers",
-    "labels": [
-      "DON#26976099",
-      "TOS#26977162"
-    ]
-  },
-  {
     "source": "Executionèr-Hyjal",
     "target": "Gÿrth-Area 52",
     "labels": [
@@ -693,6 +685,7 @@
     "source": "Woxtoxic-Area 52",
     "target": "Ørcbolg-Tichondrius",
     "labels": [
+      "MR#27557104",
       "VSA#27267411"
     ]
   },
@@ -777,6 +770,14 @@
       "AOF#25407887",
       "RLP#25407889",
       "BV#27128862"
+    ]
+  },
+  {
+    "source": "Wolfsgrr-Area 52",
+    "target": "Revatha-Thrall",
+    "labels": [
+      "DON#27557993",
+      "KR#27594252"
     ]
   },
   {
@@ -888,27 +889,6 @@
     "target": "Jordomonk-Frostmourne",
     "labels": [
       "KR#27271837"
-    ]
-  },
-  {
-    "source": "Exxibae-Stormrage",
-    "target": "Skyshocks-Stormrage",
-    "labels": [
-      "MR#24613753"
-    ]
-  },
-  {
-    "source": "Blütritter-Mal'Ganis",
-    "target": "Skyshocks-Stormrage",
-    "labels": [
-      "VSA#27510280"
-    ]
-  },
-  {
-    "source": "Charrend-Mal'Ganis",
-    "target": "Skyshocks-Stormrage",
-    "labels": [
-      "VSA#27510280"
     ]
   },
   {
@@ -1053,6 +1033,13 @@
     "target": "Blastore-Tichondrius",
     "labels": [
       "RLP#26028315"
+    ]
+  },
+  {
+    "source": "Wolfsgrr-Area 52",
+    "target": "Blastore-Tichondrius",
+    "labels": [
+      "VSA#27560349"
     ]
   },
   {
@@ -1251,10 +1238,31 @@
     ]
   },
   {
+    "source": "Swordish-Aerie Peak",
+    "target": "Agnishaman-Area 52",
+    "labels": [
+      "AOF#27596340"
+    ]
+  },
+  {
     "source": "Cikee-Frostmourne",
     "target": "Lerbdinger-Tichondrius",
     "labels": [
       "DON#27183370"
+    ]
+  },
+  {
+    "source": "Gingrbear-Area 52",
+    "target": "Lerbdinger-Tichondrius",
+    "labels": [
+      "MR#27596459"
+    ]
+  },
+  {
+    "source": "Scarm-Moon Guard",
+    "target": "Lerbdinger-Tichondrius",
+    "labels": [
+      "MR#27596459"
     ]
   },
   {
@@ -1775,12 +1783,47 @@
     ]
   },
   {
+    "source": "Gingrbear-Area 52",
+    "target": "Rzkingaioria-Stormrage",
+    "labels": [
+      "MR#27596459"
+    ]
+  },
+  {
+    "source": "Scarm-Moon Guard",
+    "target": "Rzkingaioria-Stormrage",
+    "labels": [
+      "MR#27596459"
+    ]
+  },
+  {
+    "source": "Khumi-Ragnaros",
+    "target": "Uta-Thrall",
+    "labels": [
+      "AOF#27594292"
+    ]
+  },
+  {
+    "source": "Wildzaps-Hyjal",
+    "target": "Uta-Thrall",
+    "labels": [
+      "AOF#27594292"
+    ]
+  },
+  {
     "source": "Scarm-Moon Guard",
     "target": "Isirys-Sargeras",
     "labels": [
       "AOF#27504851",
       "MR#27502748",
       "TOS#27507369"
+    ]
+  },
+  {
+    "source": "Swordish-Aerie Peak",
+    "target": "Benr-Tichondrius",
+    "labels": [
+      "AOF#27596340"
     ]
   },
   {
@@ -1796,9 +1839,17 @@
     ]
   },
   {
+    "source": "Neilwar-Illidan",
+    "target": "Riddercow-Dalaran",
+    "labels": [
+      "RLP#27587010"
+    ]
+  },
+  {
     "source": "Gargurejo-Sargeras",
     "target": "Hentry-Area 52",
     "labels": [
+      "DON#27594965",
       "MR#27545571"
     ]
   },
@@ -1806,6 +1857,7 @@
     "source": "Capitão-Dalaran",
     "target": "Hentry-Area 52",
     "labels": [
+      "DON#27594965",
       "MR#27545571"
     ]
   },
@@ -1813,7 +1865,15 @@
     "source": "Finichir-Sargeras",
     "target": "Hentry-Area 52",
     "labels": [
+      "DON#27594965",
       "MR#27545571"
+    ]
+  },
+  {
+    "source": "Horusham-Illidan",
+    "target": "Hentry-Area 52",
+    "labels": [
+      "DON#27594965"
     ]
   },
   {
@@ -1926,7 +1986,8 @@
     "labels": [
       "DON#27172603",
       "KR#27547848",
-      "TOS#27172602"
+      "TOS#27172602",
+      "BV#27594962"
     ]
   },
   {
@@ -1935,7 +1996,8 @@
     "labels": [
       "DON#27172603",
       "KR#27547848",
-      "TOS#27172602"
+      "TOS#27172602",
+      "BV#27594962"
     ]
   },
   {
@@ -1943,7 +2005,8 @@
     "target": "Daddy-Illidan",
     "labels": [
       "DON#27172603",
-      "TOS#27172602"
+      "TOS#27172602",
+      "BV#27594962"
     ]
   },
   {
@@ -1951,7 +2014,8 @@
     "target": "Daddy-Illidan",
     "labels": [
       "DON#27172603",
-      "TOS#27172602"
+      "TOS#27172602",
+      "BV#27594962"
     ]
   },
   {
@@ -1975,6 +2039,13 @@
     "labels": [
       "MR#27266621",
       "RLP#26801327"
+    ]
+  },
+  {
+    "source": "Wolfsgrr-Area 52",
+    "target": "Thickies-Thrall",
+    "labels": [
+      "VSA#27560349"
     ]
   },
   {
@@ -2087,6 +2158,41 @@
     ]
   },
   {
+    "source": "Skredywar-Area 52",
+    "target": "Glassliight-Stormrage",
+    "labels": [
+      "AOF#27592378",
+      "MR#27592379",
+      "BV#27592373"
+    ]
+  },
+  {
+    "source": "Gingrbear-Area 52",
+    "target": "Glassliight-Stormrage",
+    "labels": [
+      "AOF#27592378",
+      "MR#27592379",
+      "BV#27592373"
+    ]
+  },
+  {
+    "source": "Scarm-Moon Guard",
+    "target": "Glassliight-Stormrage",
+    "labels": [
+      "AOF#27592378",
+      "MR#27592379",
+      "BV#27592373"
+    ]
+  },
+  {
+    "source": "Skyshocks-Stormrage",
+    "target": "Glassliight-Stormrage",
+    "labels": [
+      "MR#27592379",
+      "BV#27592373"
+    ]
+  },
+  {
     "source": "Gadriel-Aerie Peak",
     "target": "Zephranê-Frostmourne",
     "labels": [
@@ -2109,7 +2215,8 @@
     "source": "Woxtoxic-Area 52",
     "target": "Xipto-Sargeras",
     "labels": [
-      "DON#26777948"
+      "DON#26777948",
+      "MR#27557104"
     ]
   },
   {
@@ -2224,50 +2331,6 @@
     "target": "Bitesham-Area 52",
     "labels": [
       "DON#26469672"
-    ]
-  },
-  {
-    "source": "Coffeecita-Illidan",
-    "target": "Irene-Frostmourne",
-    "labels": [
-      "DON#27248448",
-      "KR#27075557",
-      "MR#27248490",
-      "TOS#27504728",
-      "BV#27461782",
-      "VSA#27544357"
-    ]
-  },
-  {
-    "source": "Alendk-Illidan",
-    "target": "Irene-Frostmourne",
-    "labels": [
-      "DON#27248448",
-      "KR#27075557",
-      "MR#27248490",
-      "TOS#27504728",
-      "BV#27461782",
-      "VSA#27544357"
-    ]
-  },
-  {
-    "source": "Vitch-Ragnaros",
-    "target": "Irene-Frostmourne",
-    "labels": [
-      "DON#27248448",
-      "KR#27075557",
-      "MR#27248490",
-      "TOS#27504728",
-      "BV#27461782",
-      "VSA#27544357"
-    ]
-  },
-  {
-    "source": "Silzunë-Stormrage",
-    "target": "Irene-Frostmourne",
-    "labels": [
-      "MR#27248490",
-      "VSA#27544357"
     ]
   },
   {
@@ -2451,6 +2514,7 @@
     "source": "Coffeecita-Illidan",
     "target": "Seikari-Illidan",
     "labels": [
+      "AOF#27595540",
       "MR#27209136",
       "RLP#27209134",
       "TOS#27287313",
@@ -2461,6 +2525,7 @@
     "source": "Alendk-Illidan",
     "target": "Seikari-Illidan",
     "labels": [
+      "AOF#27595540",
       "MR#27209136",
       "RLP#27209134",
       "TOS#27287313",
@@ -2471,6 +2536,7 @@
     "source": "Vitch-Ragnaros",
     "target": "Seikari-Illidan",
     "labels": [
+      "AOF#27595540",
       "MR#27209136",
       "RLP#27209134",
       "TOS#27287313",
@@ -2478,14 +2544,15 @@
     ]
   },
   {
-    "source": "Forrestmoose-Zul'jin",
+    "source": "Woxtoxic-Area 52",
     "target": "Thottysquirt-Proudmoore",
     "labels": [
+      "MR#27557104",
       "VSA#27267411"
     ]
   },
   {
-    "source": "Woxtoxic-Area 52",
+    "source": "Forrestmoose-Zul'jin",
     "target": "Thottysquirt-Proudmoore",
     "labels": [
       "VSA#27267411"
@@ -2534,6 +2601,13 @@
     "target": "Jubeilol-Tichondrius",
     "labels": [
       "MR#26602425"
+    ]
+  },
+  {
+    "source": "Neilwar-Illidan",
+    "target": "Ulathz-Illidan",
+    "labels": [
+      "RLP#27587010"
     ]
   },
   {
@@ -2633,6 +2707,20 @@
     ]
   },
   {
+    "source": "Neilwar-Illidan",
+    "target": "Imibloom-Illidan",
+    "labels": [
+      "RLP#27587010"
+    ]
+  },
+  {
+    "source": "Swordish-Aerie Peak",
+    "target": "Dhmain-Sargeras",
+    "labels": [
+      "AOF#27596340"
+    ]
+  },
+  {
     "source": "Thottypal-Proudmoore",
     "target": "Shambolg-Tichondrius",
     "labels": [
@@ -2717,6 +2805,13 @@
     ]
   },
   {
+    "source": "Wolfsgrr-Area 52",
+    "target": "Ronninn-Illidan",
+    "labels": [
+      "KR#27594252"
+    ]
+  },
+  {
     "source": "Cyn-Hyjal",
     "target": "Nairda-Tichondrius",
     "labels": [
@@ -2790,18 +2885,20 @@
     "source": "Khumi-Ragnaros",
     "target": "Raeyla-Area 52",
     "labels": [
-      "DON#27297651"
-    ]
-  },
-  {
-    "source": "Nzylina-Illidan",
-    "target": "Raeyla-Area 52",
-    "labels": [
+      "AOF#27594292",
       "DON#27297651"
     ]
   },
   {
     "source": "Wildzaps-Hyjal",
+    "target": "Raeyla-Area 52",
+    "labels": [
+      "AOF#27594292",
+      "DON#27297651"
+    ]
+  },
+  {
+    "source": "Nzylina-Illidan",
     "target": "Raeyla-Area 52",
     "labels": [
       "DON#27297651"
@@ -2818,7 +2915,8 @@
     "source": "Woxtoxic-Area 52",
     "target": "Epig-Illidan",
     "labels": [
-      "DON#26777948"
+      "DON#26777948",
+      "MR#27557104"
     ]
   },
   {
