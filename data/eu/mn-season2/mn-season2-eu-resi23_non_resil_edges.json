@@ -110,6 +110,13 @@
     ]
   },
   {
+    "source": "Kulakgodx-Tarren Mill",
+    "target": "Nynsa-Azshara",
+    "labels": [
+      "DON#27576820"
+    ]
+  },
+  {
     "source": "Mythmaster-Taerar",
     "target": "Nynsa-Azshara",
     "labels": [
@@ -195,6 +202,7 @@
       "DON#24857849",
       "KR#26140723",
       "TOS#27416759",
+      "BV#27592204",
       "VSA#23894835"
     ]
   },
@@ -202,7 +210,8 @@
     "source": "Jisserafim-Tarren Mill",
     "target": "Dzonamvp-Draenor",
     "labels": [
-      "KR#26140723"
+      "KR#26140723",
+      "BV#27592204"
     ]
   },
   {
@@ -298,18 +307,6 @@
     ]
   },
   {
-    "source": "Relerogue-Draenor",
-    "target": "Stearawid-Tarren Mill",
-    "labels": [
-      "AOF#27212318",
-      "KR#27532837",
-      "MR#26838815",
-      "RLP#27346547",
-      "TOS#27497635",
-      "VSA#27546373"
-    ]
-  },
-  {
     "source": "Amtr-Tarren Mill",
     "target": "Sheitanaxo-Ysondre",
     "labels": [
@@ -381,6 +378,37 @@
     ]
   },
   {
+    "source": "Guthrume-Draenor",
+    "target": "Sivixdh-Draenor",
+    "labels": [
+      "DON#27586686"
+    ]
+  },
+  {
+    "source": "Yolojix-Kazzak",
+    "target": "Mostlydead-Kazzak",
+    "labels": [
+      "DON#27591896",
+      "BV#27591886"
+    ]
+  },
+  {
+    "source": "Jisoozuha-Tarren Mill",
+    "target": "Mostlydead-Kazzak",
+    "labels": [
+      "DON#27591896",
+      "BV#27591886"
+    ]
+  },
+  {
+    "source": "Stormwrath-Ravencrest",
+    "target": "Mostlydead-Kazzak",
+    "labels": [
+      "DON#27591896",
+      "BV#27591886"
+    ]
+  },
+  {
     "source": "Defilé-Drak'thul",
     "target": "Zheenm-Twisting Nether",
     "labels": [
@@ -399,6 +427,13 @@
     "target": "Zheenm-Twisting Nether",
     "labels": [
       "BV#26784498"
+    ]
+  },
+  {
+    "source": "Kulakgodx-Tarren Mill",
+    "target": "Stkk-Sanguino",
+    "labels": [
+      "DON#27576820"
     ]
   },
   {
@@ -869,17 +904,26 @@
     ]
   },
   {
+    "source": "Hazardsham-Kazzak",
+    "target": "Reilei-Kazzak",
+    "labels": [
+      "DON#27588971"
+    ]
+  },
+  {
     "source": "Pokester-Draenor",
     "target": "Reilei-Kazzak",
     "labels": [
-      "KR#26140723"
+      "KR#26140723",
+      "BV#27592204"
     ]
   },
   {
     "source": "Jisserafim-Tarren Mill",
     "target": "Reilei-Kazzak",
     "labels": [
-      "KR#26140723"
+      "KR#26140723",
+      "BV#27592204"
     ]
   },
   {
@@ -917,6 +961,13 @@
     "target": "Залпик-Howling Fjord",
     "labels": [
       "MR#27018668"
+    ]
+  },
+  {
+    "source": "Джагмент-Howling Fjord",
+    "target": "Залпик-Howling Fjord",
+    "labels": [
+      "RLP#27588789"
     ]
   },
   {
@@ -1012,6 +1063,13 @@
     "target": "Twistingcat-Tarren Mill",
     "labels": [
       "TOS#26659350"
+    ]
+  },
+  {
+    "source": "Ryndyk-Tarren Mill",
+    "target": "Cadilan-Tarren Mill",
+    "labels": [
+      "MR#27588052"
     ]
   },
   {
@@ -1189,6 +1247,13 @@
     "target": "Klockyzer-Ysondre",
     "labels": [
       "RLP#27256863"
+    ]
+  },
+  {
+    "source": "Topopapa-Ravencrest",
+    "target": "Klockyzer-Ysondre",
+    "labels": [
+      "TOS#27574184"
     ]
   },
   {
@@ -1513,6 +1578,13 @@
     ]
   },
   {
+    "source": "Ryndyk-Tarren Mill",
+    "target": "Caelumh-Tarren Mill",
+    "labels": [
+      "TOS#27585870"
+    ]
+  },
+  {
     "source": "Dwarftheban-Kazzak",
     "target": "Wogan-Twisting Nether",
     "labels": [
@@ -1570,6 +1642,15 @@
     ]
   },
   {
+    "source": "Roams-Draenor",
+    "target": "Zzet-Xavius",
+    "labels": [
+      "KR#27585701",
+      "TOS#27538528",
+      "VSA#27549747"
+    ]
+  },
+  {
     "source": "Diffw-Ravencrest",
     "target": "Zzet-Xavius",
     "labels": [
@@ -1584,11 +1665,10 @@
     ]
   },
   {
-    "source": "Roams-Draenor",
-    "target": "Zzet-Xavius",
+    "source": "Teknoboom-Ysondre",
+    "target": "Lightningjoe-Blackhand",
     "labels": [
-      "TOS#27538528",
-      "VSA#27549747"
+      "TOS#27588846"
     ]
   },
   {
@@ -1620,63 +1700,17 @@
     ]
   },
   {
-    "source": "Deemonn-Draenor",
-    "target": "Lumex-Tarren Mill",
+    "source": "Buttermuffin-Tarren Mill",
+    "target": "Makavelii-Draenor",
     "labels": [
-      "AOF#27489550",
-      "BV#27523744"
+      "TOS#27586620"
     ]
   },
   {
-    "source": "Healú-Tarren Mill",
-    "target": "Lumex-Tarren Mill",
+    "source": "Beaconsony-Drak'thul",
+    "target": "Makavelii-Draenor",
     "labels": [
-      "DON#27246534"
-    ]
-  },
-  {
-    "source": "Monsterabuse-Drak'thul",
-    "target": "Lumex-Tarren Mill",
-    "labels": [
-      "DON#27246534"
-    ]
-  },
-  {
-    "source": "Dangersh-Twisting Nether",
-    "target": "Lumex-Tarren Mill",
-    "labels": [
-      "DON#27246534"
-    ]
-  },
-  {
-    "source": "Kongscandikk-Ragnaros",
-    "target": "Lumex-Tarren Mill",
-    "labels": [
-      "KR#27543403",
-      "TOS#27438585",
-      "BV#27523744"
-    ]
-  },
-  {
-    "source": "Simy-Twisting Nether",
-    "target": "Lumex-Tarren Mill",
-    "labels": [
-      "KR#27543403"
-    ]
-  },
-  {
-    "source": "Clappy-Zirkel des Cenarius",
-    "target": "Lumex-Tarren Mill",
-    "labels": [
-      "RLP#27291175"
-    ]
-  },
-  {
-    "source": "Bagistrike-Outland",
-    "target": "Lumex-Tarren Mill",
-    "labels": [
-      "TOS#27438585",
-      "BV#27523744"
+      "BV#27582159"
     ]
   },
   {
@@ -1780,10 +1814,24 @@
     ]
   },
   {
+    "source": "Hazardsham-Kazzak",
+    "target": "Pmon-Tarren Mill",
+    "labels": [
+      "DON#27588971"
+    ]
+  },
+  {
     "source": "Spongêbob-Blackrock",
     "target": "Paymage-Twisting Nether",
     "labels": [
       "DON#23569185"
+    ]
+  },
+  {
+    "source": "Kulakgodx-Tarren Mill",
+    "target": "Yànni-Silvermoon",
+    "labels": [
+      "DON#27576820"
     ]
   },
   {
@@ -1876,6 +1924,13 @@
     ]
   },
   {
+    "source": "Ryndyk-Tarren Mill",
+    "target": "Tokýo-Silvermoon",
+    "labels": [
+      "MR#27588052"
+    ]
+  },
+  {
     "source": "Erekwarr-Twisting Nether",
     "target": "Tokýo-Silvermoon",
     "labels": [
@@ -1947,6 +2002,7 @@
     "source": "Roams-Draenor",
     "target": "Axinator-Twisting Nether",
     "labels": [
+      "KR#27585701",
       "MR#27385490",
       "TOS#27538528",
       "VSA#27549747"
@@ -1998,8 +2054,10 @@
     "source": "Buttermuffin-Tarren Mill",
     "target": "Qbit-Tarren Mill",
     "labels": [
+      "AOF#27585394",
       "DON#27523501",
-      "KR#27542128"
+      "KR#27542128",
+      "TOS#27586620"
     ]
   },
   {
@@ -2128,6 +2186,13 @@
     "target": "Overtrap-Twisting Nether",
     "labels": [
       "DON#25326941"
+    ]
+  },
+  {
+    "source": "Guthrume-Draenor",
+    "target": "Blastwho-Tarren Mill",
+    "labels": [
+      "DON#27586686"
     ]
   },
   {
@@ -2417,6 +2482,13 @@
     ]
   },
   {
+    "source": "Marvm-Tarren Mill",
+    "target": "Superharka-Twisting Nether",
+    "labels": [
+      "KR#27585709"
+    ]
+  },
+  {
     "source": "Rozeen-Tarren Mill",
     "target": "Superharka-Twisting Nether",
     "labels": [
@@ -2444,6 +2516,13 @@
     "target": "Фехо-Howling Fjord",
     "labels": [
       "BV#27230872"
+    ]
+  },
+  {
+    "source": "Teknoboom-Ysondre",
+    "target": "Baddockledoc-Ysondre",
+    "labels": [
+      "RLP#27588849"
     ]
   },
   {
@@ -2640,6 +2719,13 @@
     "target": "Cerok-Sanguino",
     "labels": [
       "MR#23574101"
+    ]
+  },
+  {
+    "source": "Ryndyk-Tarren Mill",
+    "target": "Sydnethul-Draenor",
+    "labels": [
+      "TOS#27585870"
     ]
   },
   {
@@ -2841,6 +2927,13 @@
     ]
   },
   {
+    "source": "Buttermuffin-Tarren Mill",
+    "target": "Dumleklubban-Stormscale",
+    "labels": [
+      "TOS#27586620"
+    ]
+  },
+  {
     "source": "Âvril-Tarren Mill",
     "target": "Skèr-Blackmoore",
     "labels": [
@@ -2886,6 +2979,13 @@
       "DON#27341341",
       "MR#27354874",
       "BV#27356536"
+    ]
+  },
+  {
+    "source": "Marvm-Tarren Mill",
+    "target": "Holynshort-Tarren Mill",
+    "labels": [
+      "KR#27585709"
     ]
   },
   {
@@ -2968,6 +3068,20 @@
   },
   {
     "source": "Topopapa-Ravencrest",
+    "target": "Thundera-Ragnaros",
+    "labels": [
+      "TOS#27574184"
+    ]
+  },
+  {
+    "source": "Bearbok-Marécage de Zangar",
+    "target": "Såve-Kazzak",
+    "labels": [
+      "KR#27570773"
+    ]
+  },
+  {
+    "source": "Topopapa-Ravencrest",
     "target": "Såve-Kazzak",
     "labels": [
       "MR#27410572"
@@ -3043,6 +3157,14 @@
     ]
   },
   {
+    "source": "Teknoboom-Ysondre",
+    "target": "Garenhehe-Kazzak",
+    "labels": [
+      "RLP#27588849",
+      "TOS#27588846"
+    ]
+  },
+  {
     "source": "Buttermuffin-Tarren Mill",
     "target": "Kleptomane-Blackrock",
     "labels": [
@@ -3062,6 +3184,13 @@
     "target": "Feelspoonman-Kazzak",
     "labels": [
       "DON#25722724"
+    ]
+  },
+  {
+    "source": "Buttermuffin-Tarren Mill",
+    "target": "Maniacp-Twisting Nether",
+    "labels": [
+      "AOF#27585394"
     ]
   },
   {
@@ -3282,6 +3411,20 @@
     ]
   },
   {
+    "source": "Buttermuffin-Tarren Mill",
+    "target": "Laetizeea-Blackmoore",
+    "labels": [
+      "DON#27579199"
+    ]
+  },
+  {
+    "source": "Marvm-Tarren Mill",
+    "target": "Laetizeea-Blackmoore",
+    "labels": [
+      "KR#27585709"
+    ]
+  },
+  {
     "source": "Kaggabane-Tarren Mill",
     "target": "Lonelý-Kazzak",
     "labels": [
@@ -3347,7 +3490,7 @@
   },
   {
     "source": "Yolojix-Kazzak",
-    "target": "Colosuss-Kazzak",
+    "target": "Weak-Kazzak",
     "labels": [
       "DON#27390451",
       "MR#26733941",
@@ -3357,23 +3500,25 @@
   },
   {
     "source": "Hetrø-Tarren Mill",
-    "target": "Colosuss-Kazzak",
+    "target": "Weak-Kazzak",
     "labels": [
       "DON#27390451",
-      "MR#26733941"
+      "MR#26733941",
+      "VSA#27521157"
     ]
   },
   {
     "source": "Hndrixx-Sylvanas",
-    "target": "Colosuss-Kazzak",
+    "target": "Weak-Kazzak",
     "labels": [
       "DON#27390451",
+      "RLP#27519143",
       "TOS#27399242"
     ]
   },
   {
     "source": "Stormwrath-Ravencrest",
-    "target": "Colosuss-Kazzak",
+    "target": "Weak-Kazzak",
     "labels": [
       "DON#27390451",
       "TOS#27399242",
@@ -3382,24 +3527,60 @@
   },
   {
     "source": "Sunwatch-Silvermoon",
-    "target": "Colosuss-Kazzak",
+    "target": "Weak-Kazzak",
     "labels": [
       "KR#26654150"
     ]
   },
   {
     "source": "Jisserafim-Tarren Mill",
-    "target": "Colosuss-Kazzak",
+    "target": "Weak-Kazzak",
     "labels": [
       "MR#26733941"
     ]
   },
   {
+    "source": "Dwarftheban-Kazzak",
+    "target": "Weak-Kazzak",
+    "labels": [
+      "RLP#27519143",
+      "VSA#27521157"
+    ]
+  },
+  {
+    "source": "Uglybabi-Draenor",
+    "target": "Weak-Kazzak",
+    "labels": [
+      "RLP#27519143"
+    ]
+  },
+  {
+    "source": "Sushishaman-Tarren Mill",
+    "target": "Weak-Kazzak",
+    "labels": [
+      "RLP#27519143"
+    ]
+  },
+  {
     "source": "Soothexe-Kazzak",
-    "target": "Colosuss-Kazzak",
+    "target": "Weak-Kazzak",
     "labels": [
       "TOS#27399242",
       "BV#27123327"
+    ]
+  },
+  {
+    "source": "Unförgivënz-Kazzak",
+    "target": "Weak-Kazzak",
+    "labels": [
+      "VSA#27521157"
+    ]
+  },
+  {
+    "source": "Shalixone-Silvermoon",
+    "target": "Weak-Kazzak",
+    "labels": [
+      "VSA#27521157"
     ]
   },
   {
@@ -3514,6 +3695,13 @@
     ]
   },
   {
+    "source": "Ryndyk-Tarren Mill",
+    "target": "Syrealsham-Tarren Mill",
+    "labels": [
+      "TOS#27585870"
+    ]
+  },
+  {
     "source": "Zefirqt-Bloodhoof",
     "target": "Релликвар-Gordunni",
     "labels": [
@@ -3563,6 +3751,13 @@
     ]
   },
   {
+    "source": "Джагмент-Howling Fjord",
+    "target": "Bronster-Kazzak",
+    "labels": [
+      "RLP#27588789"
+    ]
+  },
+  {
     "source": "Салатисос-Howling Fjord",
     "target": "Аречка-Howling Fjord",
     "labels": [
@@ -3608,6 +3803,7 @@
     "source": "Buttermuffin-Tarren Mill",
     "target": "Notmyykey-Tarren Mill",
     "labels": [
+      "TOS#27586620",
       "BV#27496709"
     ]
   },
@@ -3763,68 +3959,6 @@
     ]
   },
   {
-    "source": "Чёрнаявдова-Howling Fjord",
-    "target": "Козюлина-Gordunni",
-    "labels": [
-      "AOF#27500586",
-      "TOS#27440411",
-      "VSA#27501805"
-    ]
-  },
-  {
-    "source": "Кимулона-Howling Fjord",
-    "target": "Козюлина-Gordunni",
-    "labels": [
-      "AOF#27500586",
-      "TOS#27440411",
-      "VSA#27501805"
-    ]
-  },
-  {
-    "source": "Cricribzbz-Kael'thas",
-    "target": "Козюлина-Gordunni",
-    "labels": [
-      "AOF#27500586",
-      "TOS#27440411",
-      "VSA#27501805"
-    ]
-  },
-  {
-    "source": "Салатисос-Howling Fjord",
-    "target": "Козюлина-Gordunni",
-    "labels": [
-      "DON#26914444"
-    ]
-  },
-  {
-    "source": "Rinen-Kazzak",
-    "target": "Козюлина-Gordunni",
-    "labels": [
-      "DON#26914444"
-    ]
-  },
-  {
-    "source": "Kukspel-Kazzak",
-    "target": "Козюлина-Gordunni",
-    "labels": [
-      "MR#27354013"
-    ]
-  },
-  {
-    "source": "Relerogue-Draenor",
-    "target": "Козюлина-Gordunni",
-    "labels": [
-      "RLP#27346547"
-    ]
-  },
-  {
-    "source": "Валкидру-Howling Fjord",
-    "target": "Козюлина-Gordunni",
-    "labels": [
-      "VSA#27501805"
-    ]
-  },
-  {
     "source": "Diffw-Ravencrest",
     "target": "Nexaura-Stormreaver",
     "labels": [
@@ -3836,6 +3970,13 @@
     "target": "Veilman-Kazzak",
     "labels": [
       "AOF#25945065"
+    ]
+  },
+  {
+    "source": "Твентосхп-Howling Fjord",
+    "target": "Вуфлягодхх-Gordunni",
+    "labels": [
+      "DON#27583418"
     ]
   },
   {
@@ -3917,6 +4058,13 @@
     ]
   },
   {
+    "source": "Guthrume-Draenor",
+    "target": "Teqb-Twisting Nether",
+    "labels": [
+      "DON#27586686"
+    ]
+  },
+  {
     "source": "Spongêbob-Blackrock",
     "target": "Mzh-Stormscale",
     "labels": [
@@ -3984,6 +4132,13 @@
     ]
   },
   {
+    "source": "Buttermuffin-Tarren Mill",
+    "target": "Like-Kazzak",
+    "labels": [
+      "AOF#27585394"
+    ]
+  },
+  {
     "source": "Needcr-Tarren Mill",
     "target": "Like-Kazzak",
     "labels": [
@@ -4009,6 +4164,13 @@
     "target": "Like-Kazzak",
     "labels": [
       "RLP#26830640"
+    ]
+  },
+  {
+    "source": "Ryndyk-Tarren Mill",
+    "target": "Like-Kazzak",
+    "labels": [
+      "TOS#27585870"
     ]
   },
   {
@@ -4136,42 +4298,35 @@
     ]
   },
   {
-    "source": "Topopapa-Ravencrest",
-    "target": "Джагмент-Howling Fjord",
+    "source": "Dwarftheban-Kazzak",
+    "target": "Ониксор-Gordunni",
     "labels": [
-      "AOF#26779546"
+      "DON#27573823",
+      "MR#27573775"
     ]
   },
   {
-    "source": "Твентосхп-Howling Fjord",
-    "target": "Джагмент-Howling Fjord",
+    "source": "Hetrø-Tarren Mill",
+    "target": "Ониксор-Gordunni",
     "labels": [
-      "KR#27457261",
-      "MR#27410303",
-      "RLP#27494252",
-      "BV#27410298"
+      "DON#27573823",
+      "MR#27573775"
     ]
   },
   {
-    "source": "Rozeen-Tarren Mill",
-    "target": "Джагмент-Howling Fjord",
+    "source": "Unförgivënz-Kazzak",
+    "target": "Ониксор-Gordunni",
     "labels": [
-      "MR#27410303"
+      "DON#27573823",
+      "MR#27573775"
     ]
   },
   {
-    "source": "Simy-Twisting Nether",
-    "target": "Джагмент-Howling Fjord",
+    "source": "Shalixone-Silvermoon",
+    "target": "Ониксор-Gordunni",
     "labels": [
-      "MR#27410303",
-      "BV#27410298"
-    ]
-  },
-  {
-    "source": "Эрокси-Howling Fjord",
-    "target": "Джагмент-Howling Fjord",
-    "labels": [
-      "MR#27410303"
+      "DON#27573823",
+      "MR#27573775"
     ]
   },
   {
@@ -4264,6 +4419,13 @@
     "target": "Eleshar-Twisting Nether",
     "labels": [
       "MR#26655960"
+    ]
+  },
+  {
+    "source": "Deemonn-Draenor",
+    "target": "Eleshar-Twisting Nether",
+    "labels": [
+      "VSA#27580598"
     ]
   },
   {
@@ -4400,6 +4562,13 @@
     ]
   },
   {
+    "source": "Buttermuffin-Tarren Mill",
+    "target": "Skypasiive-Al'Akir",
+    "labels": [
+      "DON#27579199"
+    ]
+  },
+  {
     "source": "Diffw-Ravencrest",
     "target": "Skypasiive-Al'Akir",
     "labels": [
@@ -4460,7 +4629,8 @@
       "AOF#27540227",
       "KR#27544546",
       "MR#27541841",
-      "TOS#27457113"
+      "TOS#27457113",
+      "VSA#27589977"
     ]
   },
   {
@@ -4542,7 +4712,9 @@
     "labels": [
       "AOF#27412989",
       "DON#27411773",
-      "KR#27406544"
+      "KR#27406544",
+      "MR#27588203",
+      "RLP#27588205"
     ]
   },
   {
@@ -4551,36 +4723,16 @@
     "labels": [
       "AOF#27412989",
       "DON#27411773",
-      "KR#27406544"
+      "KR#27406544",
+      "MR#27588203",
+      "RLP#27588205"
     ]
   },
   {
-    "source": "Shobiwar-Tarren Mill",
-    "target": "Skittlersham-Blackrock",
+    "source": "Skittlersham-Blackrock",
+    "target": "Bluhaze-Blackhand",
     "labels": [
-      "AOF#27253463",
-      "KR#27306199",
-      "RLP#27223284",
-      "TOS#27223283",
-      "VSA#27306201"
-    ]
-  },
-  {
-    "source": "Dandelo-Blackhand",
-    "target": "Skittlersham-Blackrock",
-    "labels": [
-      "DON#27411773",
-      "KR#27306199",
-      "VSA#27306201"
-    ]
-  },
-  {
-    "source": "Darkyoung-Blackhand",
-    "target": "Skittlersham-Blackrock",
-    "labels": [
-      "DON#27411773",
-      "KR#27306199",
-      "VSA#27306201"
+      "RLP#27588205"
     ]
   },
   {
@@ -4588,6 +4740,13 @@
     "target": "Moistgf-Silvermoon",
     "labels": [
       "MR#25622427"
+    ]
+  },
+  {
+    "source": "Kulakgodx-Tarren Mill",
+    "target": "Басим-Fordragon",
+    "labels": [
+      "DON#27576820"
     ]
   },
   {
@@ -4751,6 +4910,13 @@
     ]
   },
   {
+    "source": "Roams-Draenor",
+    "target": "Cleanraton-Ysondre",
+    "labels": [
+      "KR#27585701"
+    ]
+  },
+  {
     "source": "Spicybun-Tarren Mill",
     "target": "Waste-Ysondre",
     "labels": [
@@ -4834,7 +5000,8 @@
       "AOF#27540227",
       "KR#27544546",
       "MR#27541841",
-      "TOS#27457113"
+      "TOS#27457113",
+      "VSA#27589977"
     ]
   },
   {
@@ -4949,6 +5116,13 @@
     "target": "Sharpay-Das Syndikat",
     "labels": [
       "DON#23569185"
+    ]
+  },
+  {
+    "source": "Buttermuffin-Tarren Mill",
+    "target": "Zohark-Hyjal",
+    "labels": [
+      "DON#27579199"
     ]
   },
   {
@@ -5069,6 +5243,13 @@
     "target": "Chowmein-Antonidas",
     "labels": [
       "TOS#24258509"
+    ]
+  },
+  {
+    "source": "Topopapa-Ravencrest",
+    "target": "Kebabsmasher-Dun Morogh",
+    "labels": [
+      "TOS#27574184"
     ]
   },
   {
@@ -5263,6 +5444,34 @@
     "labels": [
       "MR#27454790",
       "TOS#26777647"
+    ]
+  },
+  {
+    "source": "Shalixtwo-Silvermoon",
+    "target": "Woons-Hyjal",
+    "labels": [
+      "DON#27584837"
+    ]
+  },
+  {
+    "source": "Hetrø-Tarren Mill",
+    "target": "Woons-Hyjal",
+    "labels": [
+      "DON#27584837"
+    ]
+  },
+  {
+    "source": "Unförgivënz-Kazzak",
+    "target": "Woons-Hyjal",
+    "labels": [
+      "DON#27584837"
+    ]
+  },
+  {
+    "source": "Sushishaman-Tarren Mill",
+    "target": "Woons-Hyjal",
+    "labels": [
+      "DON#27584837"
     ]
   },
   {
@@ -5466,10 +5675,50 @@
     ]
   },
   {
+    "source": "Lumex-Tarren Mill",
+    "target": "Lavasurfer-Tarren Mill",
+    "labels": [
+      "DON#27583656",
+      "BV#27587170"
+    ]
+  },
+  {
+    "source": "Kongscandikk-Ragnaros",
+    "target": "Lavasurfer-Tarren Mill",
+    "labels": [
+      "DON#27583656",
+      "BV#27587170"
+    ]
+  },
+  {
+    "source": "Deemonn-Draenor",
+    "target": "Lavasurfer-Tarren Mill",
+    "labels": [
+      "DON#27583656",
+      "BV#27587170"
+    ]
+  },
+  {
+    "source": "Bagistrike-Outland",
+    "target": "Lavasurfer-Tarren Mill",
+    "labels": [
+      "DON#27583656",
+      "BV#27587170"
+    ]
+  },
+  {
     "source": "Clappy-Zirkel des Cenarius",
     "target": "Lavasurfer-Tarren Mill",
     "labels": [
       "RLP#27291175"
+    ]
+  },
+  {
+    "source": "Teknoboom-Ysondre",
+    "target": "Lolaè-Ysondre",
+    "labels": [
+      "RLP#27588849",
+      "TOS#27588846"
     ]
   },
   {
@@ -5479,7 +5728,8 @@
       "AOF#27540227",
       "KR#27544546",
       "MR#27541841",
-      "TOS#27457113"
+      "TOS#27457113",
+      "VSA#27589977"
     ]
   },
   {
@@ -5527,6 +5777,13 @@
     ]
   },
   {
+    "source": "Джагмент-Howling Fjord",
+    "target": "Davidgetter-Blackrock",
+    "labels": [
+      "RLP#27588789"
+    ]
+  },
+  {
     "source": "Pepepko-Tarren Mill",
     "target": "Sumishbear-Blackrock",
     "labels": [
@@ -5541,15 +5798,34 @@
     ]
   },
   {
-    "source": "Hetrok-Turalyon",
+    "source": "Uglybabi-Draenor",
     "target": "Dwarfthepal-Kazzak",
     "labels": [
-      "MR#27438979",
-      "TOS#27487777"
+      "DON#27579620",
+      "RLP#27589547"
     ]
   },
   {
     "source": "Unförgivënz-Kazzak",
+    "target": "Dwarfthepal-Kazzak",
+    "labels": [
+      "DON#27579620",
+      "MR#27438979",
+      "RLP#27589547",
+      "TOS#27487777",
+      "VSA#27587808"
+    ]
+  },
+  {
+    "source": "Sushishaman-Tarren Mill",
+    "target": "Dwarfthepal-Kazzak",
+    "labels": [
+      "DON#27579620",
+      "RLP#27589547"
+    ]
+  },
+  {
+    "source": "Hetrok-Turalyon",
     "target": "Dwarfthepal-Kazzak",
     "labels": [
       "MR#27438979",
@@ -5562,7 +5838,8 @@
     "labels": [
       "MR#27438979",
       "TOS#27487777",
-      "BV#24912679"
+      "BV#24912679",
+      "VSA#27587808"
     ]
   },
   {
@@ -5570,6 +5847,13 @@
     "target": "Dwarfthepal-Kazzak",
     "labels": [
       "BV#24912679"
+    ]
+  },
+  {
+    "source": "Hetrø-Tarren Mill",
+    "target": "Dwarfthepal-Kazzak",
+    "labels": [
+      "VSA#27587808"
     ]
   },
   {
@@ -5638,6 +5922,13 @@
     ]
   },
   {
+    "source": "Buttermuffin-Tarren Mill",
+    "target": "Medyumemis-Twisting Nether",
+    "labels": [
+      "AOF#27585394"
+    ]
+  },
+  {
     "source": "Syrealpal-Kazzak",
     "target": "Medyumemis-Twisting Nether",
     "labels": [
@@ -5656,6 +5947,13 @@
     "target": "Medyumemis-Twisting Nether",
     "labels": [
       "KR#27257422"
+    ]
+  },
+  {
+    "source": "Teknoboom-Ysondre",
+    "target": "Medyumemis-Twisting Nether",
+    "labels": [
+      "RLP#27588849"
     ]
   },
   {
@@ -5926,37 +6224,6 @@
     ]
   },
   {
-    "source": "Dandelo-Blackhand",
-    "target": "Raschedr-Blackrock",
-    "labels": [
-      "AOF#27412989",
-      "DON#27411773",
-      "KR#27306199",
-      "TOS#27306202",
-      "VSA#27306201"
-    ]
-  },
-  {
-    "source": "Darkyoung-Blackhand",
-    "target": "Raschedr-Blackrock",
-    "labels": [
-      "AOF#27412989",
-      "DON#27411773",
-      "KR#27306199",
-      "TOS#27306202",
-      "VSA#27306201"
-    ]
-  },
-  {
-    "source": "Shobiwar-Tarren Mill",
-    "target": "Raschedr-Blackrock",
-    "labels": [
-      "KR#27306199",
-      "TOS#27306202",
-      "VSA#27306201"
-    ]
-  },
-  {
     "source": "Yolojix-Kazzak",
     "target": "Slimwarr-Tarren Mill",
     "labels": [
@@ -6013,6 +6280,13 @@
     ]
   },
   {
+    "source": "Marvm-Tarren Mill",
+    "target": "Krelemental-Stormscale",
+    "labels": [
+      "KR#27585709"
+    ]
+  },
+  {
     "source": "Rozeen-Tarren Mill",
     "target": "Krelemental-Stormscale",
     "labels": [
@@ -6030,7 +6304,8 @@
     "source": "Чёрнаявдова-Howling Fjord",
     "target": "Валкириададх-Howling Fjord",
     "labels": [
-      "TOS#27440411"
+      "TOS#27440411",
+      "BV#27580567"
     ]
   },
   {
@@ -6044,7 +6319,8 @@
     "source": "Cricribzbz-Kael'thas",
     "target": "Валкириададх-Howling Fjord",
     "labels": [
-      "TOS#27440411"
+      "TOS#27440411",
+      "BV#27580567"
     ]
   },
   {
@@ -6097,15 +6373,30 @@
     ]
   },
   {
-    "source": "Dwarftheban-Kazzak",
+    "source": "Uglybabi-Draenor",
     "target": "Nymwarri-Blackhand",
     "labels": [
+      "DON#27579620"
+    ]
+  },
+  {
+    "source": "Unförgivënz-Kazzak",
+    "target": "Nymwarri-Blackhand",
+    "labels": [
+      "DON#27579620",
       "KR#27204338",
       "BV#27395117"
     ]
   },
   {
-    "source": "Unförgivënz-Kazzak",
+    "source": "Sushishaman-Tarren Mill",
+    "target": "Nymwarri-Blackhand",
+    "labels": [
+      "DON#27579620"
+    ]
+  },
+  {
+    "source": "Dwarftheban-Kazzak",
     "target": "Nymwarri-Blackhand",
     "labels": [
       "KR#27204338",
@@ -6197,7 +6488,8 @@
     "target": "Nextberserk-Twisting Nether",
     "labels": [
       "DON#27545232",
-      "KR#27544530"
+      "KR#27544530",
+      "MR#27589426"
     ]
   },
   {
@@ -6205,7 +6497,8 @@
     "target": "Nextberserk-Twisting Nether",
     "labels": [
       "DON#27545232",
-      "KR#27544530"
+      "KR#27544530",
+      "MR#27589426"
     ]
   },
   {
@@ -6213,7 +6506,8 @@
     "target": "Nextberserk-Twisting Nether",
     "labels": [
       "DON#27545232",
-      "KR#27544530"
+      "KR#27544530",
+      "MR#27589426"
     ]
   },
   {
@@ -6380,6 +6674,13 @@
     ]
   },
   {
+    "source": "Твентосхп-Howling Fjord",
+    "target": "Trymehard-Draenor",
+    "labels": [
+      "DON#27583418"
+    ]
+  },
+  {
     "source": "Erekwarr-Twisting Nether",
     "target": "Trymehard-Draenor",
     "labels": [
@@ -6471,6 +6772,13 @@
       "DON#26492224",
       "MR#27068626",
       "RLP#26830640"
+    ]
+  },
+  {
+    "source": "Topopapa-Ravencrest",
+    "target": "Darew-Tarren Mill",
+    "labels": [
+      "TOS#27574184"
     ]
   },
   {
@@ -6648,6 +6956,13 @@
     "target": "Fryciax-Tarren Mill",
     "labels": [
       "BV#27539268"
+    ]
+  },
+  {
+    "source": "Deemonn-Draenor",
+    "target": "Fryciax-Tarren Mill",
+    "labels": [
+      "VSA#27580598"
     ]
   },
   {
@@ -6892,6 +7207,27 @@
     ]
   },
   {
+    "source": "Джагмент-Howling Fjord",
+    "target": "Skratos-Tarren Mill",
+    "labels": [
+      "RLP#27588789"
+    ]
+  },
+  {
+    "source": "Beaconsony-Drak'thul",
+    "target": "Skratos-Tarren Mill",
+    "labels": [
+      "BV#27582159"
+    ]
+  },
+  {
+    "source": "Deemonn-Draenor",
+    "target": "Skratos-Tarren Mill",
+    "labels": [
+      "VSA#27580598"
+    ]
+  },
+  {
     "source": "Relerogue-Draenor",
     "target": "Elicopterde-Twisting Nether",
     "labels": [
@@ -6917,7 +7253,8 @@
       "AOF#27540227",
       "KR#27544546",
       "MR#27541841",
-      "TOS#27457113"
+      "TOS#27457113",
+      "VSA#27589977"
     ]
   },
   {
@@ -7138,6 +7475,20 @@
     ]
   },
   {
+    "source": "Pokester-Draenor",
+    "target": "Derwidon-Hyjal",
+    "labels": [
+      "BV#27592204"
+    ]
+  },
+  {
+    "source": "Jisserafim-Tarren Mill",
+    "target": "Derwidon-Hyjal",
+    "labels": [
+      "BV#27592204"
+    ]
+  },
+  {
     "source": "Overdryad-Ragnaros",
     "target": "Aville-Kazzak",
     "labels": [
@@ -7149,6 +7500,20 @@
     "target": "Tigolbiddy-Kazzak",
     "labels": [
       "DON#27545537"
+    ]
+  },
+  {
+    "source": "Bearbok-Marécage de Zangar",
+    "target": "Philibère-Hyjal",
+    "labels": [
+      "KR#27570773"
+    ]
+  },
+  {
+    "source": "Bearbok-Marécage de Zangar",
+    "target": "Ezrogue-Chromaggus",
+    "labels": [
+      "KR#27570773"
     ]
   },
   {
@@ -7216,6 +7581,20 @@
       "TOS#26136714",
       "BV#26777391",
       "VSA#25947662"
+    ]
+  },
+  {
+    "source": "Guthrume-Draenor",
+    "target": "Kalaan-Blackrock",
+    "labels": [
+      "DON#27586686"
+    ]
+  },
+  {
+    "source": "Roams-Draenor",
+    "target": "Kalaan-Blackrock",
+    "labels": [
+      "KR#27585701"
     ]
   },
   {
@@ -7314,6 +7693,43 @@
     "target": "Ayraisa-Blackrock",
     "labels": [
       "AOF#27350447"
+    ]
+  },
+  {
+    "source": "Uglybabi-Draenor",
+    "target": "Ayraisa-Blackrock",
+    "labels": [
+      "RLP#27589547",
+      "VSA#27590668"
+    ]
+  },
+  {
+    "source": "Unförgivënz-Kazzak",
+    "target": "Ayraisa-Blackrock",
+    "labels": [
+      "RLP#27589547"
+    ]
+  },
+  {
+    "source": "Sushishaman-Tarren Mill",
+    "target": "Ayraisa-Blackrock",
+    "labels": [
+      "RLP#27589547",
+      "VSA#27590668"
+    ]
+  },
+  {
+    "source": "Dwarftheban-Kazzak",
+    "target": "Ayraisa-Blackrock",
+    "labels": [
+      "VSA#27590668"
+    ]
+  },
+  {
+    "source": "Hndrixx-Sylvanas",
+    "target": "Ayraisa-Blackrock",
+    "labels": [
+      "VSA#27590668"
     ]
   },
   {
@@ -7517,6 +7933,7 @@
     "target": "Jixsham-Kazzak",
     "labels": [
       "DON#27545232",
+      "MR#27589426",
       "RLP#27395572"
     ]
   },
@@ -7525,6 +7942,7 @@
     "target": "Jixsham-Kazzak",
     "labels": [
       "DON#27545232",
+      "MR#27589426",
       "RLP#27395572"
     ]
   },
@@ -7534,6 +7952,7 @@
     "labels": [
       "DON#27545232",
       "KR#27330349",
+      "MR#27589426",
       "RLP#27395572",
       "TOS#27501148",
       "BV#27458681"
@@ -7647,7 +8066,26 @@
     "source": "Yolojix-Kazzak",
     "target": "Kevke-Blackmoore",
     "labels": [
-      "MR#27205547"
+      "DON#27591896",
+      "MR#27205547",
+      "BV#27591886"
+    ]
+  },
+  {
+    "source": "Jisoozuha-Tarren Mill",
+    "target": "Kevke-Blackmoore",
+    "labels": [
+      "DON#27591896",
+      "BV#27591886"
+    ]
+  },
+  {
+    "source": "Stormwrath-Ravencrest",
+    "target": "Kevke-Blackmoore",
+    "labels": [
+      "DON#27591896",
+      "MR#27205547",
+      "BV#27591886"
     ]
   },
   {
@@ -7658,10 +8096,10 @@
     ]
   },
   {
-    "source": "Stormwrath-Ravencrest",
-    "target": "Kevke-Blackmoore",
+    "source": "Hazardsham-Kazzak",
+    "target": "Dwarfstep-Hyjal",
     "labels": [
-      "MR#27205547"
+      "DON#27588971"
     ]
   },
   {
@@ -7761,6 +8199,20 @@
     "target": "Gräsrog-Stormscale",
     "labels": [
       "DON#27347697"
+    ]
+  },
+  {
+    "source": "Чёрнаявдова-Howling Fjord",
+    "target": "Gräsrog-Stormscale",
+    "labels": [
+      "BV#27580567"
+    ]
+  },
+  {
+    "source": "Cricribzbz-Kael'thas",
+    "target": "Gräsrog-Stormscale",
+    "labels": [
+      "BV#27580567"
     ]
   },
   {
@@ -7893,7 +8345,8 @@
     "labels": [
       "DON#26915165",
       "KR#26943407",
-      "BV#27093258"
+      "BV#27093258",
+      "VSA#27587808"
     ]
   },
   {
@@ -7903,7 +8356,8 @@
       "DON#26915165",
       "KR#26943407",
       "MR#26988407",
-      "TOS#27162429"
+      "TOS#27162429",
+      "VSA#27587808"
     ]
   },
   {
@@ -7914,7 +8368,8 @@
       "KR#26943407",
       "MR#26988407",
       "RLP#27384995",
-      "BV#27093258"
+      "BV#27093258",
+      "VSA#27587808"
     ]
   },
   {
@@ -7980,51 +8435,6 @@
       "MR#26919309",
       "TOS#26881983",
       "BV#26839380"
-    ]
-  },
-  {
-    "source": "Relerogue-Draenor",
-    "target": "Hazardsham-Kazzak",
-    "labels": [
-      "AOF#27212318",
-      "MR#26838815",
-      "TOS#27497635",
-      "VSA#27546373"
-    ]
-  },
-  {
-    "source": "Diffw-Ravencrest",
-    "target": "Hazardsham-Kazzak",
-    "labels": [
-      "KR#27443544"
-    ]
-  },
-  {
-    "source": "Ratormt-Twisting Nether",
-    "target": "Hazardsham-Kazzak",
-    "labels": [
-      "KR#27443544"
-    ]
-  },
-  {
-    "source": "Hakki-Taerar",
-    "target": "Hazardsham-Kazzak",
-    "labels": [
-      "RLP#27252216"
-    ]
-  },
-  {
-    "source": "Blakkii-Taerar",
-    "target": "Hazardsham-Kazzak",
-    "labels": [
-      "RLP#27252216"
-    ]
-  },
-  {
-    "source": "Spacee-Blackhand",
-    "target": "Hazardsham-Kazzak",
-    "labels": [
-      "RLP#27252216"
     ]
   },
   {
@@ -8205,53 +8615,35 @@
     ]
   },
   {
-    "source": "Dwarftheban-Kazzak",
-    "target": "Weak-Kazzak",
+    "source": "Lumex-Tarren Mill",
+    "target": "Nightclaws-Nemesis",
     "labels": [
-      "RLP#27519143",
-      "VSA#27521157"
+      "AOF#27590320",
+      "DON#27589473"
     ]
   },
   {
-    "source": "Uglybabi-Draenor",
-    "target": "Weak-Kazzak",
+    "source": "Kongscandikk-Ragnaros",
+    "target": "Nightclaws-Nemesis",
     "labels": [
-      "RLP#27519143"
+      "AOF#27590320",
+      "DON#27589473"
     ]
   },
   {
-    "source": "Hndrixx-Sylvanas",
-    "target": "Weak-Kazzak",
+    "source": "Bagistrike-Outland",
+    "target": "Nightclaws-Nemesis",
     "labels": [
-      "RLP#27519143"
+      "AOF#27590320",
+      "DON#27589473"
     ]
   },
   {
-    "source": "Sushishaman-Tarren Mill",
-    "target": "Weak-Kazzak",
+    "source": "Sähkösamppa-Stormreaver",
+    "target": "Nightclaws-Nemesis",
     "labels": [
-      "RLP#27519143"
-    ]
-  },
-  {
-    "source": "Hetrø-Tarren Mill",
-    "target": "Weak-Kazzak",
-    "labels": [
-      "VSA#27521157"
-    ]
-  },
-  {
-    "source": "Unförgivënz-Kazzak",
-    "target": "Weak-Kazzak",
-    "labels": [
-      "VSA#27521157"
-    ]
-  },
-  {
-    "source": "Shalixone-Silvermoon",
-    "target": "Weak-Kazzak",
-    "labels": [
-      "VSA#27521157"
+      "AOF#27590320",
+      "DON#27589473"
     ]
   }
 ]
